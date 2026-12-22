@@ -42,7 +42,12 @@ def main():
         max_price=cfg.get("max_price"),
     )
 
-    result = get_flights(query)
+    try:
+        result = get_flights(query)
+    except Exception as exc:
+        print(f"Fetch/parse failed ({type(exc).__name__}): {exc}")
+        return
+    
     flights = getattr(result, "flights", []) or []
 
     parsed_prices = []
