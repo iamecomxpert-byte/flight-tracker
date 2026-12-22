@@ -1,8 +1,6 @@
 name: Track Flight Prices
 
 on:
-  schedule:
-    - cron: "0 8,20 * * *" # Twice daily (UTC)
   workflow_dispatch: # Lets you click "Run workflow" manually to test
 
 permissions:
