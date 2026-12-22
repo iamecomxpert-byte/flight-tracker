@@ -1,1 +1,10 @@
-
+{
+  "from_airport": "LHR",
+  "to_airport": "HYD",
+  "date": "2027-07-02",
+  "trip": "return",
+  "seat": "business",
+  "currency": "GBP",
+  "max_stops": 1,
+  "max_price": 1400
+}
