@@ -44,8 +44,9 @@ def main():
 
     try:
         result = get_flights(query)
-    except Exception as exc:
-        print(f"Fetch/parse failed ({type(exc).__name__}): {exc}")
+    except Exception:
+        import traceback
+        traceback.print_exc()
         return
     
     flights = getattr(result, "flights", []) or []
